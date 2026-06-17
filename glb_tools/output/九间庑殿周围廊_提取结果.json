@@ -1,0 +1,4904 @@
+{
+  "glb_file": "E:\\computer\\wd_bs_code\\model\\九间庑殿周围廊.glb",
+  "node_name_count": 625,
+  "mesh_name_count": 487,
+  "material_name_count": 50,
+  "unique_raw_component_name_count": 864,
+  "unique_normalized_component_name_count": 130,
+  "normalized_component_names": [
+    {
+      "name": "0-骑凤仙人",
+      "count": 1
+    },
+    {
+      "name": "1-台基层",
+      "count": 1
+    },
+    {
+      "name": "1-龙",
+      "count": 1
+    },
+    {
+      "name": "2-凤",
+      "count": 1
+    },
+    {
+      "name": "2-柱网层",
+      "count": 1
+    },
+    {
+      "name": "3-狮子",
+      "count": 1
+    },
+    {
+      "name": "3-装修层",
+      "count": 1
+    },
+    {
+      "name": "4-斗栱层",
+      "count": 1
+    },
+    {
+      "name": "4-海马",
+      "count": 1
+    },
+    {
+      "name": "5-天马",
+      "count": 1
+    },
+    {
+      "name": "5-梁架层",
+      "count": 1
+    },
+    {
+      "name": "6-椽架层",
+      "count": 1
+    },
+    {
+      "name": "6-狎鱼",
+      "count": 1
+    },
+    {
+      "name": "7-山花/望板",
+      "count": 1
+    },
+    {
+      "name": "8-瓦作层",
+      "count": 1
+    },
+    {
+      "name": "两山.1-檐椽",
+      "count": 2
+    },
+    {
+      "name": "两山.2-下花架椽",
+      "count": 2
+    },
+    {
+      "name": "两山.3-上花架椽",
+      "count": 2
+    },
+    {
+      "name": "两山.4-脑椽",
+      "count": 2
+    },
+    {
+      "name": "两山檐瓦口线",
+      "count": 1
+    },
+    {
+      "name": "两山正身坡线",
+      "count": 1
+    },
+    {
+      "name": "两山瓦面",
+      "count": 1
+    },
+    {
+      "name": "两山翼角坡线",
+      "count": 1
+    },
+    {
+      "name": "九间庑殿周围廊",
+      "count": 1
+    },
+    {
+      "name": "仔角梁",
+      "count": 2
+    },
+    {
+      "name": "仙人",
+      "count": 1
+    },
+    {
+      "name": "凤",
+      "count": 1
+    },
+    {
+      "name": "前后檐.1-檐椽",
+      "count": 2
+    },
+    {
+      "name": "前后檐.2-下花架椽",
+      "count": 2
+    },
+    {
+      "name": "前后檐.3-上花架椽",
+      "count": 2
+    },
+    {
+      "name": "前后檐.4-脑椽",
+      "count": 2
+    },
+    {
+      "name": "前后檐瓦口线",
+      "count": 1
+    },
+    {
+      "name": "前后檐瓦面",
+      "count": 1
+    },
+    {
+      "name": "前后正身坡线",
+      "count": 1
+    },
+    {
+      "name": "前后翼角坡线",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.井口枋",
+      "count": 3
+    },
+    {
+      "name": "单翘重昂.外拽枋.上",
+      "count": 3
+    },
+    {
+      "name": "单翘重昂.外拽枋.上.平坐",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.外拽枋.下",
+      "count": 3
+    },
+    {
+      "name": "单翘重昂.外拽枋.下.平坐",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平坐",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.平身科",
+      "count": 19
+    },
+    {
+      "name": "单翘重昂.平身科.平坐",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.平身科.异色",
+      "count": 34
+    },
+    {
+      "name": "单翘重昂.平身科.异色.平坐",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.挑檐枋",
+      "count": 3
+    },
+    {
+      "name": "单翘重昂.挑檐枋.平坐",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.柱头科",
+      "count": 14
+    },
+    {
+      "name": "单翘重昂.栱垫板",
+      "count": 29
+    },
+    {
+      "name": "单翘重昂.栱垫板.平坐",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.正心枋.上",
+      "count": 3
+    },
+    {
+      "name": "单翘重昂.正心枋.上.平坐",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.正心枋.下",
+      "count": 3
+    },
+    {
+      "name": "单翘重昂.正心枋.下.平坐",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.正心枋.中",
+      "count": 3
+    },
+    {
+      "name": "单翘重昂.正心枋.中.平坐",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.角科",
+      "count": 6
+    },
+    {
+      "name": "单翘重昂.角科.平坐",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.里拽枋.上",
+      "count": 3
+    },
+    {
+      "name": "单翘重昂.里拽枋.上.平坐",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.里拽枋.下",
+      "count": 3
+    },
+    {
+      "name": "单翘重昂.里拽枋.下.平坐",
+      "count": 1
+    },
+    {
+      "name": "台明",
+      "count": 2
+    },
+    {
+      "name": "垂兽",
+      "count": 2
+    },
+    {
+      "name": "垂脊兽前",
+      "count": 2
+    },
+    {
+      "name": "垂脊兽后",
+      "count": 2
+    },
+    {
+      "name": "垂脊线",
+      "count": 1
+    },
+    {
+      "name": "大连檐.两山",
+      "count": 2
+    },
+    {
+      "name": "大连檐.前后",
+      "count": 2
+    },
+    {
+      "name": "大连檐.翼角",
+      "count": 1
+    },
+    {
+      "name": "大连檐.翼角.bevel",
+      "count": 1
+    },
+    {
+      "name": "天马",
+      "count": 1
+    },
+    {
+      "name": "套兽",
+      "count": 2
+    },
+    {
+      "name": "小连檐",
+      "count": 1
+    },
+    {
+      "name": "小连檐.bevel",
+      "count": 1
+    },
+    {
+      "name": "屋瓦.两山",
+      "count": 2
+    },
+    {
+      "name": "屋瓦.前后檐",
+      "count": 2
+    },
+    {
+      "name": "平板枋",
+      "count": 2
+    },
+    {
+      "name": "平板枋.山面",
+      "count": 2
+    },
+    {
+      "name": "望板",
+      "count": 2
+    },
+    {
+      "name": "枋.土朱",
+      "count": 10
+    },
+    {
+      "name": "枋.土朱.平坐",
+      "count": 1
+    },
+    {
+      "name": "枋.大绿",
+      "count": 8
+    },
+    {
+      "name": "枋.大绿.平坐",
+      "count": 1
+    },
+    {
+      "name": "枋.大青",
+      "count": 13
+    },
+    {
+      "name": "枋.大青.平坐",
+      "count": 3
+    },
+    {
+      "name": "柱头斗栱",
+      "count": 12
+    },
+    {
+      "name": "柱子",
+      "count": 60
+    },
+    {
+      "name": "柱顶石",
+      "count": 61
+    },
+    {
+      "name": "栱垫板",
+      "count": 2
+    },
+    {
+      "name": "桁架",
+      "count": 2
+    },
+    {
+      "name": "梁架",
+      "count": 2
+    },
+    {
+      "name": "槛框",
+      "count": 20
+    },
+    {
+      "name": "槛窗",
+      "count": 8
+    },
+    {
+      "name": "正脊",
+      "count": 1
+    },
+    {
+      "name": "正脊筒",
+      "count": 1
+    },
+    {
+      "name": "海马",
+      "count": 1
+    },
+    {
+      "name": "狎鱼",
+      "count": 1
+    },
+    {
+      "name": "狮子",
+      "count": 1
+    },
+    {
+      "name": "瓦面",
+      "count": 2
+    },
+    {
+      "name": "由戗",
+      "count": 6
+    },
+    {
+      "name": "直柱.彩画",
+      "count": 60
+    },
+    {
+      "name": "穿插枋",
+      "count": 48
+    },
+    {
+      "name": "端头盘子",
+      "count": 1
+    },
+    {
+      "name": "端头组合",
+      "count": 1
+    },
+    {
+      "name": "素平柱础",
+      "count": 61
+    },
+    {
+      "name": "翘飞椽",
+      "count": 2
+    },
+    {
+      "name": "翘飞椽定位线",
+      "count": 2
+    },
+    {
+      "name": "翼角椽",
+      "count": 2
+    },
+    {
+      "name": "翼角椽定位线",
+      "count": 2
+    },
+    {
+      "name": "老角梁",
+      "count": 2
+    },
+    {
+      "name": "老角梁.backup",
+      "count": 2
+    },
+    {
+      "name": "螭吻",
+      "count": 2
+    },
+    {
+      "name": "补间斗栱",
+      "count": 49
+    },
+    {
+      "name": "踏跺",
+      "count": 24
+    },
+    {
+      "name": "转角斗栱",
+      "count": 4
+    },
+    {
+      "name": "里口木.两山",
+      "count": 2
+    },
+    {
+      "name": "里口木.前后",
+      "count": 2
+    },
+    {
+      "name": "金枋",
+      "count": 64
+    },
+    {
+      "name": "隔扇",
+      "count": 12
+    },
+    {
+      "name": "隔扇窗",
+      "count": 64
+    },
+    {
+      "name": "隔扇门",
+      "count": 96
+    },
+    {
+      "name": "雀替",
+      "count": 28
+    },
+    {
+      "name": "雀替组合",
+      "count": 28
+    },
+    {
+      "name": "霸王拳",
+      "count": 8
+    },
+    {
+      "name": "霸王拳.彩画",
+      "count": 8
+    },
+    {
+      "name": "额枋",
+      "count": 96
+    },
+    {
+      "name": "飞椽.两山",
+      "count": 2
+    },
+    {
+      "name": "飞椽.前后",
+      "count": 2
+    },
+    {
+      "name": "龙",
+      "count": 1
+    }
+  ],
+  "raw_component_names": [
+    {
+      "name": "0-骑凤仙人",
+      "normalized_name": "0-骑凤仙人",
+      "count": 1
+    },
+    {
+      "name": "1-台基层",
+      "normalized_name": "1-台基层",
+      "count": 1
+    },
+    {
+      "name": "1-龙",
+      "normalized_name": "1-龙",
+      "count": 1
+    },
+    {
+      "name": "2-凤",
+      "normalized_name": "2-凤",
+      "count": 1
+    },
+    {
+      "name": "2-柱网层",
+      "normalized_name": "2-柱网层",
+      "count": 1
+    },
+    {
+      "name": "3-狮子",
+      "normalized_name": "3-狮子",
+      "count": 1
+    },
+    {
+      "name": "3-装修层",
+      "normalized_name": "3-装修层",
+      "count": 1
+    },
+    {
+      "name": "4-斗栱层",
+      "normalized_name": "4-斗栱层",
+      "count": 1
+    },
+    {
+      "name": "4-海马",
+      "normalized_name": "4-海马",
+      "count": 1
+    },
+    {
+      "name": "5-天马",
+      "normalized_name": "5-天马",
+      "count": 1
+    },
+    {
+      "name": "5-梁架层",
+      "normalized_name": "5-梁架层",
+      "count": 1
+    },
+    {
+      "name": "6-椽架层",
+      "normalized_name": "6-椽架层",
+      "count": 1
+    },
+    {
+      "name": "6-狎鱼",
+      "normalized_name": "6-狎鱼",
+      "count": 1
+    },
+    {
+      "name": "7-山花/望板",
+      "normalized_name": "7-山花/望板",
+      "count": 1
+    },
+    {
+      "name": "8-瓦作层",
+      "normalized_name": "8-瓦作层",
+      "count": 1
+    },
+    {
+      "name": "两山.1-檐椽",
+      "normalized_name": "两山.1-檐椽",
+      "count": 2
+    },
+    {
+      "name": "两山.2-下花架椽",
+      "normalized_name": "两山.2-下花架椽",
+      "count": 1
+    },
+    {
+      "name": "两山.2-下花架椽.001",
+      "normalized_name": "两山.2-下花架椽",
+      "count": 1
+    },
+    {
+      "name": "两山.3-上花架椽",
+      "normalized_name": "两山.3-上花架椽",
+      "count": 1
+    },
+    {
+      "name": "两山.3-上花架椽.001",
+      "normalized_name": "两山.3-上花架椽",
+      "count": 1
+    },
+    {
+      "name": "两山.4-脑椽",
+      "normalized_name": "两山.4-脑椽",
+      "count": 1
+    },
+    {
+      "name": "两山.4-脑椽.001",
+      "normalized_name": "两山.4-脑椽",
+      "count": 1
+    },
+    {
+      "name": "两山檐瓦口线",
+      "normalized_name": "两山檐瓦口线",
+      "count": 1
+    },
+    {
+      "name": "两山正身坡线",
+      "normalized_name": "两山正身坡线",
+      "count": 1
+    },
+    {
+      "name": "两山瓦面",
+      "normalized_name": "两山瓦面",
+      "count": 1
+    },
+    {
+      "name": "两山翼角坡线",
+      "normalized_name": "两山翼角坡线",
+      "count": 1
+    },
+    {
+      "name": "九间庑殿周围廊",
+      "normalized_name": "九间庑殿周围廊",
+      "count": 1
+    },
+    {
+      "name": "仔角梁",
+      "normalized_name": "仔角梁",
+      "count": 2
+    },
+    {
+      "name": "仙人",
+      "normalized_name": "仙人",
+      "count": 1
+    },
+    {
+      "name": "凤",
+      "normalized_name": "凤",
+      "count": 1
+    },
+    {
+      "name": "前后檐.1-檐椽",
+      "normalized_name": "前后檐.1-檐椽",
+      "count": 2
+    },
+    {
+      "name": "前后檐.2-下花架椽",
+      "normalized_name": "前后檐.2-下花架椽",
+      "count": 1
+    },
+    {
+      "name": "前后檐.2-下花架椽.001",
+      "normalized_name": "前后檐.2-下花架椽",
+      "count": 1
+    },
+    {
+      "name": "前后檐.3-上花架椽",
+      "normalized_name": "前后檐.3-上花架椽",
+      "count": 1
+    },
+    {
+      "name": "前后檐.3-上花架椽.001",
+      "normalized_name": "前后檐.3-上花架椽",
+      "count": 1
+    },
+    {
+      "name": "前后檐.4-脑椽",
+      "normalized_name": "前后檐.4-脑椽",
+      "count": 1
+    },
+    {
+      "name": "前后檐.4-脑椽.001",
+      "normalized_name": "前后檐.4-脑椽",
+      "count": 1
+    },
+    {
+      "name": "前后檐瓦口线",
+      "normalized_name": "前后檐瓦口线",
+      "count": 1
+    },
+    {
+      "name": "前后檐瓦面",
+      "normalized_name": "前后檐瓦面",
+      "count": 1
+    },
+    {
+      "name": "前后正身坡线",
+      "normalized_name": "前后正身坡线",
+      "count": 1
+    },
+    {
+      "name": "前后翼角坡线",
+      "normalized_name": "前后翼角坡线",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.井口枋.001",
+      "normalized_name": "单翘重昂.井口枋",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.井口枋.002",
+      "normalized_name": "单翘重昂.井口枋",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.井口枋.003",
+      "normalized_name": "单翘重昂.井口枋",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.外拽枋.上.001",
+      "normalized_name": "单翘重昂.外拽枋.上",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.外拽枋.上.002",
+      "normalized_name": "单翘重昂.外拽枋.上",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.外拽枋.上.003",
+      "normalized_name": "单翘重昂.外拽枋.上",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.外拽枋.上.平坐.001",
+      "normalized_name": "单翘重昂.外拽枋.上.平坐",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.外拽枋.下.001",
+      "normalized_name": "单翘重昂.外拽枋.下",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.外拽枋.下.002",
+      "normalized_name": "单翘重昂.外拽枋.下",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.外拽枋.下.003",
+      "normalized_name": "单翘重昂.外拽枋.下",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.外拽枋.下.平坐.001",
+      "normalized_name": "单翘重昂.外拽枋.下.平坐",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平坐.001",
+      "normalized_name": "单翘重昂.平坐",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.平身科.001",
+      "normalized_name": "单翘重昂.平身科",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.平身科.002",
+      "normalized_name": "单翘重昂.平身科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.003",
+      "normalized_name": "单翘重昂.平身科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.004",
+      "normalized_name": "单翘重昂.平身科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.005",
+      "normalized_name": "单翘重昂.平身科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.006",
+      "normalized_name": "单翘重昂.平身科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.007",
+      "normalized_name": "单翘重昂.平身科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.008",
+      "normalized_name": "单翘重昂.平身科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.009",
+      "normalized_name": "单翘重昂.平身科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.010",
+      "normalized_name": "单翘重昂.平身科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.011",
+      "normalized_name": "单翘重昂.平身科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.012",
+      "normalized_name": "单翘重昂.平身科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.013",
+      "normalized_name": "单翘重昂.平身科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.014",
+      "normalized_name": "单翘重昂.平身科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.015",
+      "normalized_name": "单翘重昂.平身科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.016",
+      "normalized_name": "单翘重昂.平身科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.017",
+      "normalized_name": "单翘重昂.平身科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.018",
+      "normalized_name": "单翘重昂.平身科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.平坐.001",
+      "normalized_name": "单翘重昂.平身科.平坐",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.平身科.异色.001",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.平身科.异色.002",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.003",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.004",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.005",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.006",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.007",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.008",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.009",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.010",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.011",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.012",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.013",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.014",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.015",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.016",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.017",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.018",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.019",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.020",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.021",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.022",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.023",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.024",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.025",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.026",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.027",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.028",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.029",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.030",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.031",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.032",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.033",
+      "normalized_name": "单翘重昂.平身科.异色",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.平身科.异色.平坐.001",
+      "normalized_name": "单翘重昂.平身科.异色.平坐",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.挑檐枋.001",
+      "normalized_name": "单翘重昂.挑檐枋",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.挑檐枋.002",
+      "normalized_name": "单翘重昂.挑檐枋",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.挑檐枋.003",
+      "normalized_name": "单翘重昂.挑檐枋",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.挑檐枋.平坐.001",
+      "normalized_name": "单翘重昂.挑檐枋.平坐",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.柱头科.001",
+      "normalized_name": "单翘重昂.柱头科",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.柱头科.002",
+      "normalized_name": "单翘重昂.柱头科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.柱头科.003",
+      "normalized_name": "单翘重昂.柱头科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.柱头科.004",
+      "normalized_name": "单翘重昂.柱头科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.柱头科.005",
+      "normalized_name": "单翘重昂.柱头科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.柱头科.006",
+      "normalized_name": "单翘重昂.柱头科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.柱头科.007",
+      "normalized_name": "单翘重昂.柱头科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.柱头科.008",
+      "normalized_name": "单翘重昂.柱头科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.柱头科.009",
+      "normalized_name": "单翘重昂.柱头科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.柱头科.010",
+      "normalized_name": "单翘重昂.柱头科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.柱头科.011",
+      "normalized_name": "单翘重昂.柱头科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.柱头科.012",
+      "normalized_name": "单翘重昂.柱头科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.柱头科.013",
+      "normalized_name": "单翘重昂.柱头科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.栱垫板.001",
+      "normalized_name": "单翘重昂.栱垫板",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.栱垫板.002",
+      "normalized_name": "单翘重昂.栱垫板",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.栱垫板.003",
+      "normalized_name": "单翘重昂.栱垫板",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.栱垫板.004",
+      "normalized_name": "单翘重昂.栱垫板",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.栱垫板.005",
+      "normalized_name": "单翘重昂.栱垫板",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.栱垫板.006",
+      "normalized_name": "单翘重昂.栱垫板",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.栱垫板.007",
+      "normalized_name": "单翘重昂.栱垫板",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.栱垫板.008",
+      "normalized_name": "单翘重昂.栱垫板",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.栱垫板.009",
+      "normalized_name": "单翘重昂.栱垫板",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.栱垫板.010",
+      "normalized_name": "单翘重昂.栱垫板",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.栱垫板.011",
+      "normalized_name": "单翘重昂.栱垫板",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.栱垫板.012",
+      "normalized_name": "单翘重昂.栱垫板",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.栱垫板.013",
+      "normalized_name": "单翘重昂.栱垫板",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.栱垫板.014",
+      "normalized_name": "单翘重昂.栱垫板",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.栱垫板.015",
+      "normalized_name": "单翘重昂.栱垫板",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.栱垫板.平坐.001",
+      "normalized_name": "单翘重昂.栱垫板.平坐",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.正心枋.上.001",
+      "normalized_name": "单翘重昂.正心枋.上",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.正心枋.上.002",
+      "normalized_name": "单翘重昂.正心枋.上",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.正心枋.上.003",
+      "normalized_name": "单翘重昂.正心枋.上",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.正心枋.上.平坐.001",
+      "normalized_name": "单翘重昂.正心枋.上.平坐",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.正心枋.下.001",
+      "normalized_name": "单翘重昂.正心枋.下",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.正心枋.下.002",
+      "normalized_name": "单翘重昂.正心枋.下",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.正心枋.下.003",
+      "normalized_name": "单翘重昂.正心枋.下",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.正心枋.下.平坐.001",
+      "normalized_name": "单翘重昂.正心枋.下.平坐",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.正心枋.中.001",
+      "normalized_name": "单翘重昂.正心枋.中",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.正心枋.中.002",
+      "normalized_name": "单翘重昂.正心枋.中",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.正心枋.中.003",
+      "normalized_name": "单翘重昂.正心枋.中",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.正心枋.中.平坐.001",
+      "normalized_name": "单翘重昂.正心枋.中.平坐",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.角科.001",
+      "normalized_name": "单翘重昂.角科",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.角科.002",
+      "normalized_name": "单翘重昂.角科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.角科.003",
+      "normalized_name": "单翘重昂.角科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.角科.004",
+      "normalized_name": "单翘重昂.角科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.角科.005",
+      "normalized_name": "单翘重昂.角科",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.角科.平坐.001",
+      "normalized_name": "单翘重昂.角科.平坐",
+      "count": 2
+    },
+    {
+      "name": "单翘重昂.里拽枋.上.001",
+      "normalized_name": "单翘重昂.里拽枋.上",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.里拽枋.上.002",
+      "normalized_name": "单翘重昂.里拽枋.上",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.里拽枋.上.003",
+      "normalized_name": "单翘重昂.里拽枋.上",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.里拽枋.上.平坐.002",
+      "normalized_name": "单翘重昂.里拽枋.上.平坐",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.里拽枋.上.平坐.003",
+      "normalized_name": "单翘重昂.里拽枋.上.平坐",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.里拽枋.下.001",
+      "normalized_name": "单翘重昂.里拽枋.下",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.里拽枋.下.002",
+      "normalized_name": "单翘重昂.里拽枋.下",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.里拽枋.下.003",
+      "normalized_name": "单翘重昂.里拽枋.下",
+      "count": 1
+    },
+    {
+      "name": "单翘重昂.里拽枋.下.平坐.001",
+      "normalized_name": "单翘重昂.里拽枋.下.平坐",
+      "count": 1
+    },
+    {
+      "name": "台明",
+      "normalized_name": "台明",
+      "count": 2
+    },
+    {
+      "name": "垂兽",
+      "normalized_name": "垂兽",
+      "count": 2
+    },
+    {
+      "name": "垂脊兽前",
+      "normalized_name": "垂脊兽前",
+      "count": 2
+    },
+    {
+      "name": "垂脊兽后",
+      "normalized_name": "垂脊兽后",
+      "count": 2
+    },
+    {
+      "name": "垂脊线",
+      "normalized_name": "垂脊线",
+      "count": 1
+    },
+    {
+      "name": "大连檐.两山",
+      "normalized_name": "大连檐.两山",
+      "count": 2
+    },
+    {
+      "name": "大连檐.前后",
+      "normalized_name": "大连檐.前后",
+      "count": 2
+    },
+    {
+      "name": "大连檐.翼角",
+      "normalized_name": "大连檐.翼角",
+      "count": 1
+    },
+    {
+      "name": "大连檐.翼角.bevel",
+      "normalized_name": "大连檐.翼角.bevel",
+      "count": 1
+    },
+    {
+      "name": "天马",
+      "normalized_name": "天马",
+      "count": 1
+    },
+    {
+      "name": "套兽",
+      "normalized_name": "套兽",
+      "count": 2
+    },
+    {
+      "name": "小连檐",
+      "normalized_name": "小连檐",
+      "count": 1
+    },
+    {
+      "name": "小连檐.bevel",
+      "normalized_name": "小连檐.bevel",
+      "count": 1
+    },
+    {
+      "name": "屋瓦.两山",
+      "normalized_name": "屋瓦.两山",
+      "count": 2
+    },
+    {
+      "name": "屋瓦.前后檐",
+      "normalized_name": "屋瓦.前后檐",
+      "count": 2
+    },
+    {
+      "name": "平板枋",
+      "normalized_name": "平板枋",
+      "count": 2
+    },
+    {
+      "name": "平板枋.山面",
+      "normalized_name": "平板枋.山面",
+      "count": 2
+    },
+    {
+      "name": "望板",
+      "normalized_name": "望板",
+      "count": 2
+    },
+    {
+      "name": "枋.土朱.001",
+      "normalized_name": "枋.土朱",
+      "count": 1
+    },
+    {
+      "name": "枋.土朱.002",
+      "normalized_name": "枋.土朱",
+      "count": 1
+    },
+    {
+      "name": "枋.土朱.003",
+      "normalized_name": "枋.土朱",
+      "count": 1
+    },
+    {
+      "name": "枋.土朱.005",
+      "normalized_name": "枋.土朱",
+      "count": 1
+    },
+    {
+      "name": "枋.土朱.006",
+      "normalized_name": "枋.土朱",
+      "count": 1
+    },
+    {
+      "name": "枋.土朱.007",
+      "normalized_name": "枋.土朱",
+      "count": 1
+    },
+    {
+      "name": "枋.土朱.008",
+      "normalized_name": "枋.土朱",
+      "count": 1
+    },
+    {
+      "name": "枋.土朱.009",
+      "normalized_name": "枋.土朱",
+      "count": 1
+    },
+    {
+      "name": "枋.土朱.010",
+      "normalized_name": "枋.土朱",
+      "count": 1
+    },
+    {
+      "name": "枋.土朱.011",
+      "normalized_name": "枋.土朱",
+      "count": 1
+    },
+    {
+      "name": "枋.土朱.平坐.001",
+      "normalized_name": "枋.土朱.平坐",
+      "count": 1
+    },
+    {
+      "name": "枋.大绿.001",
+      "normalized_name": "枋.大绿",
+      "count": 1
+    },
+    {
+      "name": "枋.大绿.002",
+      "normalized_name": "枋.大绿",
+      "count": 1
+    },
+    {
+      "name": "枋.大绿.004",
+      "normalized_name": "枋.大绿",
+      "count": 1
+    },
+    {
+      "name": "枋.大绿.005",
+      "normalized_name": "枋.大绿",
+      "count": 1
+    },
+    {
+      "name": "枋.大绿.006",
+      "normalized_name": "枋.大绿",
+      "count": 1
+    },
+    {
+      "name": "枋.大绿.007",
+      "normalized_name": "枋.大绿",
+      "count": 1
+    },
+    {
+      "name": "枋.大绿.008",
+      "normalized_name": "枋.大绿",
+      "count": 1
+    },
+    {
+      "name": "枋.大绿.009",
+      "normalized_name": "枋.大绿",
+      "count": 1
+    },
+    {
+      "name": "枋.大绿.平坐.001",
+      "normalized_name": "枋.大绿.平坐",
+      "count": 1
+    },
+    {
+      "name": "枋.大青.001",
+      "normalized_name": "枋.大青",
+      "count": 1
+    },
+    {
+      "name": "枋.大青.002",
+      "normalized_name": "枋.大青",
+      "count": 1
+    },
+    {
+      "name": "枋.大青.003",
+      "normalized_name": "枋.大青",
+      "count": 1
+    },
+    {
+      "name": "枋.大青.004",
+      "normalized_name": "枋.大青",
+      "count": 1
+    },
+    {
+      "name": "枋.大青.006",
+      "normalized_name": "枋.大青",
+      "count": 1
+    },
+    {
+      "name": "枋.大青.007",
+      "normalized_name": "枋.大青",
+      "count": 1
+    },
+    {
+      "name": "枋.大青.008",
+      "normalized_name": "枋.大青",
+      "count": 1
+    },
+    {
+      "name": "枋.大青.009",
+      "normalized_name": "枋.大青",
+      "count": 1
+    },
+    {
+      "name": "枋.大青.010",
+      "normalized_name": "枋.大青",
+      "count": 1
+    },
+    {
+      "name": "枋.大青.011",
+      "normalized_name": "枋.大青",
+      "count": 1
+    },
+    {
+      "name": "枋.大青.012",
+      "normalized_name": "枋.大青",
+      "count": 1
+    },
+    {
+      "name": "枋.大青.013",
+      "normalized_name": "枋.大青",
+      "count": 1
+    },
+    {
+      "name": "枋.大青.014",
+      "normalized_name": "枋.大青",
+      "count": 1
+    },
+    {
+      "name": "枋.大青.平坐.001",
+      "normalized_name": "枋.大青.平坐",
+      "count": 1
+    },
+    {
+      "name": "枋.大青.平坐.002",
+      "normalized_name": "枋.大青.平坐",
+      "count": 1
+    },
+    {
+      "name": "枋.大青.平坐.003",
+      "normalized_name": "枋.大青.平坐",
+      "count": 1
+    },
+    {
+      "name": "柱头斗栱",
+      "normalized_name": "柱头斗栱",
+      "count": 1
+    },
+    {
+      "name": "柱头斗栱.001",
+      "normalized_name": "柱头斗栱",
+      "count": 1
+    },
+    {
+      "name": "柱头斗栱.002",
+      "normalized_name": "柱头斗栱",
+      "count": 1
+    },
+    {
+      "name": "柱头斗栱.003",
+      "normalized_name": "柱头斗栱",
+      "count": 1
+    },
+    {
+      "name": "柱头斗栱.004",
+      "normalized_name": "柱头斗栱",
+      "count": 1
+    },
+    {
+      "name": "柱头斗栱.005",
+      "normalized_name": "柱头斗栱",
+      "count": 1
+    },
+    {
+      "name": "柱头斗栱.006",
+      "normalized_name": "柱头斗栱",
+      "count": 1
+    },
+    {
+      "name": "柱头斗栱.007",
+      "normalized_name": "柱头斗栱",
+      "count": 1
+    },
+    {
+      "name": "柱头斗栱.008",
+      "normalized_name": "柱头斗栱",
+      "count": 1
+    },
+    {
+      "name": "柱头斗栱.009",
+      "normalized_name": "柱头斗栱",
+      "count": 1
+    },
+    {
+      "name": "柱头斗栱.010",
+      "normalized_name": "柱头斗栱",
+      "count": 1
+    },
+    {
+      "name": "柱头斗栱.011",
+      "normalized_name": "柱头斗栱",
+      "count": 1
+    },
+    {
+      "name": "柱子.0/0",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.0/1",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.0/2",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.0/3",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.0/4",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.0/5",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.1/0",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.1/1",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.1/2",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.1/3",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.1/4",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.1/5",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.2/0",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.2/1",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.2/2",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.2/3",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.2/4",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.2/5",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.3/0",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.3/1",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.3/2",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.3/3",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.3/4",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.3/5",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.4/0",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.4/1",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.4/2",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.4/3",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.4/4",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.4/5",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.5/0",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.5/1",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.5/2",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.5/3",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.5/4",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.5/5",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.6/0",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.6/1",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.6/2",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.6/3",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.6/4",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.6/5",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.7/0",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.7/1",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.7/2",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.7/3",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.7/4",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.7/5",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.8/0",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.8/1",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.8/2",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.8/3",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.8/4",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.8/5",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.9/0",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.9/1",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.9/2",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.9/3",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.9/4",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱子.9/5",
+      "normalized_name": "柱子",
+      "count": 1
+    },
+    {
+      "name": "柱顶石",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.001",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.002",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.003",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.004",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.005",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.006",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.007",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.008",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.009",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.010",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.011",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.012",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.013",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.014",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.015",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.016",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.017",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.018",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.019",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.020",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.021",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.022",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.023",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.024",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.025",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.026",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.027",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.028",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.029",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.030",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.031",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.032",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.033",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.034",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.035",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.036",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.037",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.038",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.039",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.040",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.041",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.042",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.043",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.044",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.045",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.046",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.047",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.048",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.049",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.050",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.051",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.052",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.053",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.054",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.055",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.056",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.057",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.058",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.059",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "柱顶石.060",
+      "normalized_name": "柱顶石",
+      "count": 1
+    },
+    {
+      "name": "栱垫板.001",
+      "normalized_name": "栱垫板",
+      "count": 1
+    },
+    {
+      "name": "栱垫板.003",
+      "normalized_name": "栱垫板",
+      "count": 1
+    },
+    {
+      "name": "桁架",
+      "normalized_name": "桁架",
+      "count": 2
+    },
+    {
+      "name": "梁架",
+      "normalized_name": "梁架",
+      "count": 2
+    },
+    {
+      "name": "槛框",
+      "normalized_name": "槛框",
+      "count": 1
+    },
+    {
+      "name": "槛框.001",
+      "normalized_name": "槛框",
+      "count": 1
+    },
+    {
+      "name": "槛框.002",
+      "normalized_name": "槛框",
+      "count": 1
+    },
+    {
+      "name": "槛框.003",
+      "normalized_name": "槛框",
+      "count": 1
+    },
+    {
+      "name": "槛框.004",
+      "normalized_name": "槛框",
+      "count": 1
+    },
+    {
+      "name": "槛框.005",
+      "normalized_name": "槛框",
+      "count": 1
+    },
+    {
+      "name": "槛框.006",
+      "normalized_name": "槛框",
+      "count": 1
+    },
+    {
+      "name": "槛框.007",
+      "normalized_name": "槛框",
+      "count": 1
+    },
+    {
+      "name": "槛框.008",
+      "normalized_name": "槛框",
+      "count": 1
+    },
+    {
+      "name": "槛框.009",
+      "normalized_name": "槛框",
+      "count": 1
+    },
+    {
+      "name": "槛框.010",
+      "normalized_name": "槛框",
+      "count": 1
+    },
+    {
+      "name": "槛框.011",
+      "normalized_name": "槛框",
+      "count": 1
+    },
+    {
+      "name": "槛框.012",
+      "normalized_name": "槛框",
+      "count": 1
+    },
+    {
+      "name": "槛框.013",
+      "normalized_name": "槛框",
+      "count": 1
+    },
+    {
+      "name": "槛框.014",
+      "normalized_name": "槛框",
+      "count": 1
+    },
+    {
+      "name": "槛框.015",
+      "normalized_name": "槛框",
+      "count": 1
+    },
+    {
+      "name": "槛框.016",
+      "normalized_name": "槛框",
+      "count": 1
+    },
+    {
+      "name": "槛框.017",
+      "normalized_name": "槛框",
+      "count": 1
+    },
+    {
+      "name": "槛框.018",
+      "normalized_name": "槛框",
+      "count": 1
+    },
+    {
+      "name": "槛框.019",
+      "normalized_name": "槛框",
+      "count": 1
+    },
+    {
+      "name": "槛窗.1/1#1/2",
+      "normalized_name": "槛窗",
+      "count": 1
+    },
+    {
+      "name": "槛窗.1/1#2/1",
+      "normalized_name": "槛窗",
+      "count": 1
+    },
+    {
+      "name": "槛窗.1/3#1/4",
+      "normalized_name": "槛窗",
+      "count": 1
+    },
+    {
+      "name": "槛窗.1/4#2/4",
+      "normalized_name": "槛窗",
+      "count": 1
+    },
+    {
+      "name": "槛窗.7/1#8/1",
+      "normalized_name": "槛窗",
+      "count": 1
+    },
+    {
+      "name": "槛窗.7/4#8/4",
+      "normalized_name": "槛窗",
+      "count": 1
+    },
+    {
+      "name": "槛窗.8/1#8/2",
+      "normalized_name": "槛窗",
+      "count": 1
+    },
+    {
+      "name": "槛窗.8/3#8/4",
+      "normalized_name": "槛窗",
+      "count": 1
+    },
+    {
+      "name": "正脊",
+      "normalized_name": "正脊",
+      "count": 1
+    },
+    {
+      "name": "正脊筒",
+      "normalized_name": "正脊筒",
+      "count": 1
+    },
+    {
+      "name": "海马",
+      "normalized_name": "海马",
+      "count": 1
+    },
+    {
+      "name": "狎鱼",
+      "normalized_name": "狎鱼",
+      "count": 1
+    },
+    {
+      "name": "狮子",
+      "normalized_name": "狮子",
+      "count": 1
+    },
+    {
+      "name": "瓦面.001",
+      "normalized_name": "瓦面",
+      "count": 1
+    },
+    {
+      "name": "瓦面.002",
+      "normalized_name": "瓦面",
+      "count": 1
+    },
+    {
+      "name": "由戗",
+      "normalized_name": "由戗",
+      "count": 2
+    },
+    {
+      "name": "由戗.001",
+      "normalized_name": "由戗",
+      "count": 2
+    },
+    {
+      "name": "由戗.002",
+      "normalized_name": "由戗",
+      "count": 2
+    },
+    {
+      "name": "直柱.彩画",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.001",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.002",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.003",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.004",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.005",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.006",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.007",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.008",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.009",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.010",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.011",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.012",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.013",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.014",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.015",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.016",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.017",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.018",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.019",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.020",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.021",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.022",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.023",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.024",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.025",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.026",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.027",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.028",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.029",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.030",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.031",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.032",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.033",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.034",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.035",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.036",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.037",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.038",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.039",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.040",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.041",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.042",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.043",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.044",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.045",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.046",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.047",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.048",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.049",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.050",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.051",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.052",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.053",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.054",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.055",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.056",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.057",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.058",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "直柱.彩画.059",
+      "normalized_name": "直柱.彩画",
+      "count": 1
+    },
+    {
+      "name": "穿插枋.0/1#1/1",
+      "normalized_name": "穿插枋",
+      "count": 2
+    },
+    {
+      "name": "穿插枋.0/2#1/2",
+      "normalized_name": "穿插枋",
+      "count": 2
+    },
+    {
+      "name": "穿插枋.0/3#1/3",
+      "normalized_name": "穿插枋",
+      "count": 2
+    },
+    {
+      "name": "穿插枋.0/4#1/4",
+      "normalized_name": "穿插枋",
+      "count": 2
+    },
+    {
+      "name": "穿插枋.1/0#1/1",
+      "normalized_name": "穿插枋",
+      "count": 2
+    },
+    {
+      "name": "穿插枋.1/5#1/4",
+      "normalized_name": "穿插枋",
+      "count": 2
+    },
+    {
+      "name": "穿插枋.2/0#2/1",
+      "normalized_name": "穿插枋",
+      "count": 2
+    },
+    {
+      "name": "穿插枋.2/5#2/4",
+      "normalized_name": "穿插枋",
+      "count": 2
+    },
+    {
+      "name": "穿插枋.3/0#3/1",
+      "normalized_name": "穿插枋",
+      "count": 2
+    },
+    {
+      "name": "穿插枋.3/5#3/4",
+      "normalized_name": "穿插枋",
+      "count": 2
+    },
+    {
+      "name": "穿插枋.4/0#4/1",
+      "normalized_name": "穿插枋",
+      "count": 2
+    },
+    {
+      "name": "穿插枋.4/5#4/4",
+      "normalized_name": "穿插枋",
+      "count": 2
+    },
+    {
+      "name": "穿插枋.5/0#5/1",
+      "normalized_name": "穿插枋",
+      "count": 2
+    },
+    {
+      "name": "穿插枋.5/5#5/4",
+      "normalized_name": "穿插枋",
+      "count": 2
+    },
+    {
+      "name": "穿插枋.6/0#6/1",
+      "normalized_name": "穿插枋",
+      "count": 2
+    },
+    {
+      "name": "穿插枋.6/5#6/4",
+      "normalized_name": "穿插枋",
+      "count": 2
+    },
+    {
+      "name": "穿插枋.7/0#7/1",
+      "normalized_name": "穿插枋",
+      "count": 2
+    },
+    {
+      "name": "穿插枋.7/5#7/4",
+      "normalized_name": "穿插枋",
+      "count": 2
+    },
+    {
+      "name": "穿插枋.8/0#8/1",
+      "normalized_name": "穿插枋",
+      "count": 2
+    },
+    {
+      "name": "穿插枋.8/5#8/4",
+      "normalized_name": "穿插枋",
+      "count": 2
+    },
+    {
+      "name": "穿插枋.9/1#8/1",
+      "normalized_name": "穿插枋",
+      "count": 2
+    },
+    {
+      "name": "穿插枋.9/2#8/2",
+      "normalized_name": "穿插枋",
+      "count": 2
+    },
+    {
+      "name": "穿插枋.9/3#8/3",
+      "normalized_name": "穿插枋",
+      "count": 2
+    },
+    {
+      "name": "穿插枋.9/4#8/4",
+      "normalized_name": "穿插枋",
+      "count": 2
+    },
+    {
+      "name": "端头盘子",
+      "normalized_name": "端头盘子",
+      "count": 1
+    },
+    {
+      "name": "端头组合",
+      "normalized_name": "端头组合",
+      "count": 1
+    },
+    {
+      "name": "素平柱础",
+      "normalized_name": "素平柱础",
+      "count": 2
+    },
+    {
+      "name": "素平柱础.001",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.002",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.003",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.004",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.005",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.006",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.007",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.008",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.009",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.010",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.011",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.012",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.013",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.014",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.015",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.016",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.017",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.018",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.019",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.020",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.021",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.022",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.023",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.024",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.025",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.026",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.027",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.028",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.029",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.030",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.031",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.032",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.033",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.034",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.035",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.036",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.037",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.038",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.039",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.040",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.041",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.042",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.043",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.044",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.045",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.046",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.047",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.048",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.049",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.050",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.051",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.052",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.053",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.054",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.055",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.056",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.057",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.058",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "素平柱础.059",
+      "normalized_name": "素平柱础",
+      "count": 1
+    },
+    {
+      "name": "翘飞椽",
+      "normalized_name": "翘飞椽",
+      "count": 2
+    },
+    {
+      "name": "翘飞椽定位线",
+      "normalized_name": "翘飞椽定位线",
+      "count": 1
+    },
+    {
+      "name": "翘飞椽定位线.002",
+      "normalized_name": "翘飞椽定位线",
+      "count": 1
+    },
+    {
+      "name": "翼角椽",
+      "normalized_name": "翼角椽",
+      "count": 2
+    },
+    {
+      "name": "翼角椽定位线",
+      "normalized_name": "翼角椽定位线",
+      "count": 1
+    },
+    {
+      "name": "翼角椽定位线.001",
+      "normalized_name": "翼角椽定位线",
+      "count": 1
+    },
+    {
+      "name": "老角梁",
+      "normalized_name": "老角梁",
+      "count": 2
+    },
+    {
+      "name": "老角梁.backup",
+      "normalized_name": "老角梁.backup",
+      "count": 2
+    },
+    {
+      "name": "螭吻",
+      "normalized_name": "螭吻",
+      "count": 2
+    },
+    {
+      "name": "补间斗栱",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.001",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.002",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.003",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.004",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.005",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.006",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.007",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.008",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.009",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.010",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.011",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.012",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.013",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.014",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.015",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.016",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.017",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.018",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.019",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.020",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.021",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.022",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.023",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.024",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.025",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.026",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.027",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.028",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.029",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.030",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.031",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.032",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.033",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.034",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.035",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.036",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.037",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.038",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.039",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.040",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.041",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.042",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.043",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.044",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.045",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.046",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.047",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "补间斗栱.048",
+      "normalized_name": "补间斗栱",
+      "count": 1
+    },
+    {
+      "name": "踏跺.0/2#0/3",
+      "normalized_name": "踏跺",
+      "count": 2
+    },
+    {
+      "name": "踏跺.2/0#3/0",
+      "normalized_name": "踏跺",
+      "count": 2
+    },
+    {
+      "name": "踏跺.2/5#3/5",
+      "normalized_name": "踏跺",
+      "count": 2
+    },
+    {
+      "name": "踏跺.3/0#4/0",
+      "normalized_name": "踏跺",
+      "count": 2
+    },
+    {
+      "name": "踏跺.3/5#4/5",
+      "normalized_name": "踏跺",
+      "count": 2
+    },
+    {
+      "name": "踏跺.4/0#5/0",
+      "normalized_name": "踏跺",
+      "count": 2
+    },
+    {
+      "name": "踏跺.4/5#5/5",
+      "normalized_name": "踏跺",
+      "count": 2
+    },
+    {
+      "name": "踏跺.5/0#6/0",
+      "normalized_name": "踏跺",
+      "count": 2
+    },
+    {
+      "name": "踏跺.5/5#6/5",
+      "normalized_name": "踏跺",
+      "count": 2
+    },
+    {
+      "name": "踏跺.6/0#7/0",
+      "normalized_name": "踏跺",
+      "count": 2
+    },
+    {
+      "name": "踏跺.6/5#7/5",
+      "normalized_name": "踏跺",
+      "count": 2
+    },
+    {
+      "name": "踏跺.9/2#9/3",
+      "normalized_name": "踏跺",
+      "count": 2
+    },
+    {
+      "name": "转角斗栱",
+      "normalized_name": "转角斗栱",
+      "count": 1
+    },
+    {
+      "name": "转角斗栱.001",
+      "normalized_name": "转角斗栱",
+      "count": 1
+    },
+    {
+      "name": "转角斗栱.002",
+      "normalized_name": "转角斗栱",
+      "count": 1
+    },
+    {
+      "name": "转角斗栱.003",
+      "normalized_name": "转角斗栱",
+      "count": 1
+    },
+    {
+      "name": "里口木.两山",
+      "normalized_name": "里口木.两山",
+      "count": 2
+    },
+    {
+      "name": "里口木.前后",
+      "normalized_name": "里口木.前后",
+      "count": 2
+    },
+    {
+      "name": "金枋.1/2#2/2",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.1/3#2/3",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.2/1#2/2",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.2/2#2/3",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.2/2#3/2",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.2/3#2/4",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.2/3#3/3",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.3/1#3/2",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.3/2#3/3",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.3/2#4/2",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.3/3#3/4",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.3/3#4/3",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.4/1#4/2",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.4/2#4/3",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.4/2#5/2",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.4/3#4/4",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.4/3#5/3",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.5/1#5/2",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.5/2#5/3",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.5/2#6/2",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.5/3#5/4",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.5/3#6/3",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.6/1#6/2",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.6/2#6/3",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.6/2#7/2",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.6/3#6/4",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.6/3#7/3",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.7/1#7/2",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.7/2#7/3",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.7/2#8/2",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.7/3#7/4",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "金枋.7/3#8/3",
+      "normalized_name": "金枋",
+      "count": 2
+    },
+    {
+      "name": "隔扇.1/2#1/3",
+      "normalized_name": "隔扇",
+      "count": 1
+    },
+    {
+      "name": "隔扇.2/1#3/1",
+      "normalized_name": "隔扇",
+      "count": 1
+    },
+    {
+      "name": "隔扇.2/4#3/4",
+      "normalized_name": "隔扇",
+      "count": 1
+    },
+    {
+      "name": "隔扇.3/1#4/1",
+      "normalized_name": "隔扇",
+      "count": 1
+    },
+    {
+      "name": "隔扇.3/4#4/4",
+      "normalized_name": "隔扇",
+      "count": 1
+    },
+    {
+      "name": "隔扇.4/1#5/1",
+      "normalized_name": "隔扇",
+      "count": 1
+    },
+    {
+      "name": "隔扇.4/4#5/4",
+      "normalized_name": "隔扇",
+      "count": 1
+    },
+    {
+      "name": "隔扇.5/1#6/1",
+      "normalized_name": "隔扇",
+      "count": 1
+    },
+    {
+      "name": "隔扇.5/4#6/4",
+      "normalized_name": "隔扇",
+      "count": 1
+    },
+    {
+      "name": "隔扇.6/1#7/1",
+      "normalized_name": "隔扇",
+      "count": 1
+    },
+    {
+      "name": "隔扇.6/4#7/4",
+      "normalized_name": "隔扇",
+      "count": 1
+    },
+    {
+      "name": "隔扇.8/2#8/3",
+      "normalized_name": "隔扇",
+      "count": 1
+    },
+    {
+      "name": "隔扇窗",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.001",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.002",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.003",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.004",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.005",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.006",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.007",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.008",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.009",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.010",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.011",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.012",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.013",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.014",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.015",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.016",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.017",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.018",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.019",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.020",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.021",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.022",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.023",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.024",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.025",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.026",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.027",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.028",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.029",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.030",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇窗.031",
+      "normalized_name": "隔扇窗",
+      "count": 2
+    },
+    {
+      "name": "隔扇门",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.001",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.002",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.003",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.004",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.005",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.006",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.007",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.008",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.009",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.010",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.011",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.012",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.013",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.014",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.015",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.016",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.017",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.018",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.019",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.020",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.021",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.022",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.023",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.024",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.025",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.026",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.027",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.028",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.029",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.030",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.031",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.032",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.033",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.034",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.035",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.036",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.037",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.038",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.039",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.040",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.041",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.042",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.043",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.044",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.045",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.046",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "隔扇门.047",
+      "normalized_name": "隔扇门",
+      "count": 2
+    },
+    {
+      "name": "雀替.0/0#0/1",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.0/0#1/0",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.0/1#0/2",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.0/2#0/3",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.0/3#0/4",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.0/4#0/5",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.0/5#1/5",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.1/0#2/0",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.1/5#2/5",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.2/0#3/0",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.2/5#3/5",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.3/0#4/0",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.3/5#4/5",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.4/0#5/0",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.4/5#5/5",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.5/0#6/0",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.5/5#6/5",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.6/0#7/0",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.6/5#7/5",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.7/0#8/0",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.7/5#8/5",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.8/0#9/0",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.8/5#9/5",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.9/0#9/1",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.9/1#9/2",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.9/2#9/3",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.9/3#9/4",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替.9/4#9/5",
+      "normalized_name": "雀替",
+      "count": 1
+    },
+    {
+      "name": "雀替组合",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.001",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.002",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.003",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.004",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.005",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.006",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.007",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.008",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.009",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.010",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.011",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.012",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.013",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.014",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.015",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.016",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.017",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.018",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.019",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.020",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.021",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.022",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.023",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.024",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.025",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.026",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "雀替组合.027",
+      "normalized_name": "雀替组合",
+      "count": 1
+    },
+    {
+      "name": "霸王拳",
+      "normalized_name": "霸王拳",
+      "count": 1
+    },
+    {
+      "name": "霸王拳.001",
+      "normalized_name": "霸王拳",
+      "count": 1
+    },
+    {
+      "name": "霸王拳.002",
+      "normalized_name": "霸王拳",
+      "count": 1
+    },
+    {
+      "name": "霸王拳.003",
+      "normalized_name": "霸王拳",
+      "count": 1
+    },
+    {
+      "name": "霸王拳.004",
+      "normalized_name": "霸王拳",
+      "count": 1
+    },
+    {
+      "name": "霸王拳.005",
+      "normalized_name": "霸王拳",
+      "count": 1
+    },
+    {
+      "name": "霸王拳.006",
+      "normalized_name": "霸王拳",
+      "count": 1
+    },
+    {
+      "name": "霸王拳.007",
+      "normalized_name": "霸王拳",
+      "count": 1
+    },
+    {
+      "name": "霸王拳.彩画",
+      "normalized_name": "霸王拳.彩画",
+      "count": 1
+    },
+    {
+      "name": "霸王拳.彩画.001",
+      "normalized_name": "霸王拳.彩画",
+      "count": 1
+    },
+    {
+      "name": "霸王拳.彩画.002",
+      "normalized_name": "霸王拳.彩画",
+      "count": 1
+    },
+    {
+      "name": "霸王拳.彩画.003",
+      "normalized_name": "霸王拳.彩画",
+      "count": 1
+    },
+    {
+      "name": "霸王拳.彩画.004",
+      "normalized_name": "霸王拳.彩画",
+      "count": 1
+    },
+    {
+      "name": "霸王拳.彩画.005",
+      "normalized_name": "霸王拳.彩画",
+      "count": 1
+    },
+    {
+      "name": "霸王拳.彩画.006",
+      "normalized_name": "霸王拳.彩画",
+      "count": 1
+    },
+    {
+      "name": "霸王拳.彩画.007",
+      "normalized_name": "霸王拳.彩画",
+      "count": 1
+    },
+    {
+      "name": "额枋.0/0#0/1",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.0/0#1/0",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.0/1#0/2",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.0/2#0/3",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.0/3#0/4",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.0/4#0/5",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.0/5#1/5",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.1/0#2/0",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.1/1#1/2",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.1/1#2/1",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.1/2#1/3",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.1/3#1/4",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.1/4#2/4",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.1/5#2/5",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.2/0#3/0",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.2/1#3/1",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.2/4#3/4",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.2/5#3/5",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.3/0#4/0",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.3/1#4/1",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.3/4#4/4",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.3/5#4/5",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.4/0#5/0",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.4/1#5/1",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.4/4#5/4",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.4/5#5/5",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.5/0#6/0",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.5/1#6/1",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.5/4#6/4",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.5/5#6/5",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.6/0#7/0",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.6/1#7/1",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.6/4#7/4",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.6/5#7/5",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.7/0#8/0",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.7/1#8/1",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.7/4#8/4",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.7/5#8/5",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.8/0#9/0",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.8/1#8/2",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.8/2#8/3",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.8/3#8/4",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.8/5#9/5",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.9/0#9/1",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.9/1#9/2",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.9/2#9/3",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.9/3#9/4",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "额枋.9/4#9/5",
+      "normalized_name": "额枋",
+      "count": 2
+    },
+    {
+      "name": "飞椽.两山",
+      "normalized_name": "飞椽.两山",
+      "count": 2
+    },
+    {
+      "name": "飞椽.前后",
+      "normalized_name": "飞椽.前后",
+      "count": 2
+    },
+    {
+      "name": "龙",
+      "normalized_name": "龙",
+      "count": 1
+    }
+  ],
+  "material_names": [
+    "石材",
+    "方砖缦地",
+    "条砖横铺",
+    "石头",
+    "漆.土朱",
+    "柱头贴图",
+    "漆.大绿",
+    "漆.金",
+    "漆.二绿",
+    "漆.黑",
+    "梁枋彩画.S",
+    "梁枋彩画.异色.S",
+    "垫板.公母草",
+    "垫板.箍头",
+    "梁枋彩画.L",
+    "梁枋彩画.异色.L",
+    "梁枋彩画.XL",
+    "梁枋彩画.异色.XL",
+    "三交六椀.红",
+    "绦环",
+    "壶门",
+    "彩画.雀替.短",
+    "漆.大青",
+    "漆.二青",
+    "彩画.雀替.长",
+    "漆.土朱",
+    "漆.大青",
+    "漆.大绿",
+    "漆.金",
+    "漆.二青",
+    "漆.二绿",
+    "工王云",
+    "漆.黑",
+    "斗栱描边",
+    "栱间贴图",
+    "栱间背景",
+    "平板枋.行龙",
+    "梁枋彩画.异色.M",
+    "端头坐龙",
+    "原木",
+    "檐椽头",
+    "檐椽头-异色",
+    "子角梁",
+    "飞椽",
+    "琉璃.脊兽.黄",
+    "琉璃.黄",
+    "垂兽.黄",
+    "套兽.黄",
+    "瓦当.黄",
+    "螭吻.黄"
+  ]
+}

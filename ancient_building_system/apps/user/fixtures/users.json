@@ -1,0 +1,46 @@
+[
+  {
+    "model": "user.user",
+    "pk": 1,
+    "fields": {
+      "username": "admin",
+      "password": "pbkdf2_sha256$720000$saltADMIN0000000000$hashedpasswordADMIN000000000000000000000000=",
+      "role": "admin",
+      "phone": "13800138001",
+      "create_time": "2025-01-10T08:00:00.000Z"
+    }
+  },
+  {
+    "model": "user.user",
+    "pk": 2,
+    "fields": {
+      "username": "zhang_wei",
+      "password": "pbkdf2_sha256$720000$saltZHANG0000000000$hashedpasswordZHANG000000000000000000000000=",
+      "role": "user",
+      "phone": "13912345678",
+      "create_time": "2025-01-12T09:15:00.000Z"
+    }
+  },
+  {
+    "model": "user.user",
+    "pk": 3,
+    "fields": {
+      "username": "li_fang",
+      "password": "pbkdf2_sha256$720000$saltLIFANG000000000$hashedpasswordLIFANG000000000000000000000000=",
+      "role": "user",
+      "phone": "13823456789",
+      "create_time": "2025-01-15T10:30:00.000Z"
+    }
+  },
+  {
+    "model": "user.user",
+    "pk": 4,
+    "fields": {
+      "username": "wang_jun",
+      "password": "pbkdf2_sha256$720000$saltWANGJUN00000000$hashedpasswordWANGJUN00000000000000000000000=",
+      "role": "user",
+      "phone": "13934567890",
+      "create_time": "2025-02-01T11:00:00.000Z"
+    }
+  }
+]

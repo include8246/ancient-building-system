@@ -1,0 +1,83 @@
+# ================================
+# Python / Django
+# ================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+*.log
+*.pot
+*.mo
+*.po
+
+# Virtual environment
+venv/
+env/
+.venv/
+.env
+*.env
+
+# Django
+media/
+staticfiles/
+logs/
+*.sqlite3
+db.sqlite3
+
+# ================================
+# Node / Vue / Frontend
+# ================================
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ================================
+# IDE & Editor
+# ================================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*.swo
+*~
+
+# ================================
+# OS
+# ================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ================================
+# Large files
+# ================================
+*.zip
+*.tar.gz
+*.7z
+*.rar
+*.obj
+*.glb
+*.gltf
+
+# Except fixture data if any
+!.gitkeep
+
+# ================================
+# Temp
+# ================================
+_test_*.txt
+_out.txt
